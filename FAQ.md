@@ -3,7 +3,11 @@
 like pubsub, alerting. people ask question firstly. and when the system get update, the system will notify the user.
 
 
-存储有哪些需求？
+# 存储有哪些需求？
+## 读取模式
+* 全文检索 （搜索引擎 ES， solr）
+* 关联检索 （主键关联 relational database， key value store or graph store）
+* 主键检索 （key value store）；主键 + version检索 （how？）
 
 
 # 对象管理
@@ -52,5 +56,8 @@ how to solve conflicts?
 
 synchronizing external indices(search server)
 indices 如何支持多版本？
+
+* 关系需要索引吗？
+* 索引需要支持re-visioning吗？ 需要！ how？
 
 
